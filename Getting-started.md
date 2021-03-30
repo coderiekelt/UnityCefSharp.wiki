@@ -1,9 +1,4 @@
-Welcome to UnityCefSharp! In this article we'll walk through setting up your project, scene and adding our first Cef instance to render our UI.
-
-### Preparing your project
-At the moment, you will manually have to run `CefServer.exe <instance ID>` to serve as your "server".
-
-Copy all DLLs except `UnityEngine.dll` from `CefClient/bin/Release` to `<somewhere in your project>/Plugins`.
+Welcome to UnityCefSharp! In this article we'll walk through setting up your scene and adding our first Cef instance to render our UI.
 
 ### Setting up your scene
 From `CefClient.dll` add `InstanceManager` to an empty `GameObject`, and set `Instance ID` to the same value you provided for `CefServer.exe`.
