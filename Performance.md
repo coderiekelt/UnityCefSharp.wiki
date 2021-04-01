@@ -6,4 +6,4 @@ If you are still experiencing issues with performance, you can tweak the `CefIns
 
 You can of course turn this into a configurable option in your game's settings menu, be careful to limit the user in what value they can set though as changes to this value are *immediately* picked up by the thread and can slow your game to a halt if it's set too high.
 
-If this does not have a desirable effect, you can also experiment with `CefInstance.ApplyMipMaps` (default `true`)
+If this does not have a desirable effect, you can also experiment with `CefInstance.ApplyMipMaps` (default `true`.)
