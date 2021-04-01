@@ -45,7 +45,6 @@ public static class InvokeTest
 <script>
 (async function()
 {
-// <embed user provided code here>
 	await CefSharp.BindObjectAsync("staticInvoker");
 
 	var updateH1 = function(result) {
