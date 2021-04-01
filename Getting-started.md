@@ -1,7 +1,7 @@
 Welcome to UnityCefSharp! In this article we'll walk through setting up your scene and adding our first Cef instance to render our UI.
 
 ### Setting up your project
-**Note: if you already have the Newtonsoft.Json namespace available in your project, use `PostBuildClient.bat.dist`, if you do not have this namespace in your project yet, use `PostBuildClient.bat.distWithJson`**  
+**Note: if you already have the Newtonsoft.Json namespace available in your project use `PostBuildClient.bat.dist`, if you do not have this namespace in your project yet use `PostBuildClient.bat.distWithJson`**  
   
 Tweak `PostBuildClient.bat` and `PostBuildServer.bat` and set your target directories appropriately. If you do not have these `.bat` files, copy them from their respective `.bat.dist` files.
 
