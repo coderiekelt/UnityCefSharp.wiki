@@ -10,7 +10,7 @@ CefInstance.Eval("window.location.href = 'https://www.google.com/';");
 To evaluate with a callback, you can call `CefInstance.EvalCallback(string javascript, Action<string> callback)`  
 **Example**
 ```cs
-CefIntance.Eval("window.location.href = 'https://www.google.com/';", (string result) => {
+CefIntance.EvalCallback("window.location.href = 'https://www.google.com/';", (string result) => {
     Debug.Log(result); // https://www.google.com
 });
 ```
