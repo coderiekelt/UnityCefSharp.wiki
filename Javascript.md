@@ -6,7 +6,7 @@ To evaluate without a callback simply call `CefInstance.Eval(string javascript)`
 ```cs
 CefInstance.Eval("window.location.href = 'https://www.google.com/';");
 ```
-
+  
 To evaluate with a callback, you can call `CefInstance.EvalCallback(string javascript, Action<string> callback)`  
 **Example**
 ```cs
