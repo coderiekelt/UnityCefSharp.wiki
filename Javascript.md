@@ -18,7 +18,7 @@ CefIntance.EvalCallback("window.location.href = 'https://www.google.com/';", (st
 ## Invoking static classes from Javascript
 By default a Javascript object can be exposed to invoke static methods in your static classes.  
   
-To get the static method invoker, you need to call `await CefSharp.BindObjectAsync("staticInvoker");` in Javascript.
+To get the static method invoker, you need to call `CefSharp.BindObjectAsync("staticInvoker");` in Javascript.
 Now you can call `staticInvoker.invoke(class, method, arguments[], callback);`.  
   
 **Note: you will always receive a `string` result as an argument in your callback, and you can *only* use strings as arguments. Use JSON for effective communication.**  
